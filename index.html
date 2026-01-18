@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake</title>
+    <!-- Importing Orbitron for that Sci-Fi/Cyberpunk look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="ui-panel">
+            <div class="score-board">
+                <span class="label">SCORE</span>
+                <span id="score">000</span>
+            </div>
+            <div class="score-board">
+                <span class="label">HIGH SCORE</span>
+                <span id="high-score">000</span>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        
+        <div class="controls-hint">
+            USE <span class="key">WAYSD</span> OR <span class="key">ARROWS</span> TO MOVE
+        </div>
+    </div>
+
+    <!-- Audio elements could go here later -->
+
+    <script src="game.js"></script>
+</body>
+</html>
